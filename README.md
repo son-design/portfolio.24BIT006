@@ -9,7 +9,7 @@ This is my personal portfolio website built using HTML5 and CSS3.
 - Contact form
 
 ## Live Site
-https://yourusername.github.io/portfolio/
+https://son-design.github.io/portfolio.24BIT006/
 
 ## Author
-Your Name
+Hamidu Ibrahimu Nchalikwao
